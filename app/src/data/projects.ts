@@ -471,6 +471,26 @@ export const projects: ProjectItem[] = [
       ],
     },
   },
+  {
+    slug: 'pacific-rush',
+    title: 'Pacific Rush',
+    description: 'A browser driving game set in Santa Palma and Costa Dorada',
+    longDescription: 'Explore an original driving game across Santa Palma and the wider Costa Dorada region, with free driving, time trials, and places to visit on foot.',
+    tags: ['JavaScript', 'Three.js', 'WebGL 2', 'Game Development'],
+    image: 'https://raw.githubusercontent.com/Zaheer-verse/pacific-rush/main/Screenshots/city.jpg',
+    gradient: 'from-cyan-500 to-blue-600',
+    externalUrl: 'https://pacific-rush.vercel.app/',
+    githubUrl: 'https://github.com/Zaheer-verse/pacific-rush',
+    detail: {
+      subtitle: 'An Original WebGL Driving Game',
+      intro: ['Pacific Rush is an offline driving game set in Santa Palma and the wider Costa Dorada region.', 'The game builds roads, car models, and textures locally in a WebGL 2 browser.'],
+      objectives: [{ label: 'Experience', value: 'Explore the city and procedural region by car or on foot.' }, { label: 'Approach', value: 'Create a browser-based 3D driving experience using JavaScript and Three.js.' }],
+      keyFeatures: ['Free driving and time trials', 'Region map, destinations, fast travel, and waypoints', 'On-foot exploration and visitable interiors', 'Traffic, pedestrians, weather, and time-of-day controls'],
+      software: ['JavaScript', 'Three.js', 'WebGL 2', 'HTML and CSS'],
+      deliverables: ['Playable web game', 'Public GitHub repository', 'Vercel deployment'],
+      media: [{ type: 'image', src: 'https://raw.githubusercontent.com/Zaheer-verse/pacific-rush/main/Screenshots/city.jpg', label: 'Driving through Santa Palma' }],
+    },
+  },
 ];
 
 export const findProject = (slug: string) =>
