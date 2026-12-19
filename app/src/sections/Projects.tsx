@@ -161,7 +161,7 @@ const Projects = () => {
                         <Github size={16} aria-hidden="true" /> GitHub
                       </a>
                     )}
-                    {project.slug === 'pacific-rush' && (<a href="https://github.com/Zaheer-verse/pacific-rush/archive/refs/heads/main.zip" className="interactive-surface flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border theme-outline text-theme-primary text-sm font-medium" title="Extract the ZIP, then open index.html or Play Pacific Rush.cmd">Download ZIP</a>a>)}
+                    {project.slug === 'pacific-rush' && (<a href="https://github.com/Zaheer-verse/pacific-rush/archive/refs/heads/main.zip" className="interactive-surface flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border theme-outline text-theme-primary text-sm font-medium" title="Extract the ZIP, then open index.html or Play Pacific Rush.cmd">Download ZIP</a>)}
                   </div>
                 </div>
 
