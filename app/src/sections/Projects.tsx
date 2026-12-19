@@ -146,13 +146,13 @@ const Projects = () => {
                       target={project.externalUrl ? '_blank' : undefined}
                       rel={project.externalUrl ? 'noopener noreferrer' : undefined}
                       data-cursor="button"
-                      data-cursor-label={project.externalUrl ? 'Open Project' : 'View Project'}
+                      data-cursor-label={project.slug === 'pacific-rush' ? 'Play' : project.externalUrl ? 'Open Project' : 'View Project'}
                       className="interactive-surface flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-500 text-white text-sm font-medium hover:bg-indigo-600 transition-colors"
                       whileHover={{ scale: 1.02, y: -1 }}
                       whileTap={{ scale: 0.98 }}
                     >
                       <ExternalLink size={16} />
-                      {project.externalUrl ? 'Open Project' : 'View Details'}
+                      {project.slug === 'pacific-rush' ? 'Play' : project.externalUrl ? 'Open Project' : 'View Details'}
                     </motion.a>
                     {project.githubUrl && (
                       <a href={project.githubUrl} target="_blank" rel="noopener noreferrer"
@@ -161,6 +161,7 @@ const Projects = () => {
                         <Github size={16} aria-hidden="true" /> GitHub
                       </a>
                     )}
+                    {project.slug === 'pacific-rush' && (<a href="https://github.com/Zaheer-verse/pacific-rush/archive/refs/heads/main.zip" className="interactive-surface flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border theme-outline text-theme-primary text-sm font-medium" title="Extract the ZIP, then open index.html or Play Pacific Rush.cmd">Download ZIP</a>a>)}
                   </div>
                 </div>
 
