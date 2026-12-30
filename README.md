@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-hero-light.svg">
-  <img src="./profile-hero-dark.svg" width="100%" alt="Zaheer Yousaf — Computer Science student building IoT systems, web applications, AI developer workflows, and energy research projects">
-</picture>
+<img src="./profile-hero-cinematic.gif" width="100%" alt="Zaheer Yousaf — animated original 3D engineering portfolio banner">
 
 <br/>
 
