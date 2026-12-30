@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
 <title id="title">Zaheer Yousaf — Systems, software and research</title><desc id="desc">An isometric stack of floating computing layers alongside the developer's name and focus areas.</desc>
-<defs>
+<style>
+@keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes glow{0%,100%{opacity:.44}50%{opacity:.95}}
+@keyframes scan{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:40}}
+.float{animation:hover 5s ease-in-out infinite}
+.signal{animation:glow 3s ease-in-out infinite}
+.flow{animation:scan 5s linear infinite}
+@media(prefers-reduced-motion:reduce){.float,.signal,.flow{animation:none}}
+</style><defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111F"/><stop offset="1" stop-color="#172A42"/></linearGradient>
 <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#92F2E2"/><stop offset="1" stop-color="#81E6D9"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#314D68" stroke-opacity=".25" stroke-width="1"/></pattern>
@@ -10,21 +18,21 @@
 <g clip-path="url(#clip)">
 <rect width="1200" height="410" fill="url(#bg)"/>
 <rect x="660" width="540" height="410" fill="url(#grid)"/>
-<ellipse cx="930" cy="205" rx="270" ry="195" fill="url(#halo)"/>
+<ellipse class="signal" cx="930" cy="205" rx="270" ry="195" fill="url(#halo)"/>
 <path d="M690 315L940 170L1160 297M728 340L972 198L1190 324M765 365L1008 223M710 290L888 393M755 263L973 388M800 236L1046 378" stroke="#314D68" stroke-opacity=".50" stroke-width="1" fill="none"/>
 <g opacity=".36" fill="none" stroke="#81E6D9" stroke-width="1.4"><path d="M746 91V54H806M1107 313H1150V267"/><circle cx="746" cy="91" r="3"/><circle cx="1107" cy="313" r="3"/></g>
 <ellipse cx="936" cy="350" rx="153" ry="30" fill="#02070D" opacity=".32"/>
 <g opacity="1" stroke="#314D68" stroke-width="1.2" stroke-linejoin="round"><polygon points="794,294 936,363 936,388 794,319" fill="#0D243B"/><polygon points="936,363 1078,294 1078,319 936,388" fill="#0D243B"/><polygon points="936,225 1078,294 936,363 794,294" fill="#264564"/></g>
 <g opacity="1" stroke="#314D68" stroke-width="1.2" stroke-linejoin="round"><polygon points="811,252 936,313 936,336 811,275" fill="#1E6980"/><polygon points="936,313 1061,252 1061,275 936,336" fill="#0D243B"/><polygon points="936,191 1061,252 936,313 811,252" fill="#264564"/></g>
-<g fill="none" stroke="#81E6D9" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="4 8"><path d="M811 252V179M1061 252V179M936 313V240"/></g>
+<g class="flow" fill="none" stroke="#81E6D9" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="4 8"><path d="M811 252V179M1061 252V179M936 313V240"/></g>
 <g opacity="1" stroke="#E1FFFB" stroke-width="1.2" stroke-linejoin="round"><polygon points="815,192 936,251 936,275 815,216" fill="#1E6980"/><polygon points="936,251 1057,192 1057,216 936,275" fill="#174355"/><polygon points="936,133 1057,192 936,251 815,192" fill="#92F2E2"/></g>
-<g opacity="1" stroke="#E1FFFB" stroke-width="1.2" stroke-linejoin="round"><polygon points="837,131 936,179 936,237 837,189" fill="#1E6980"/><polygon points="936,179 1035,131 1035,189 936,237" fill="#174355"/><polygon points="936,83 1035,131 936,179 837,131" fill="url(#surface)"/></g>
+<g class="float"><g opacity="1" stroke="#E1FFFB" stroke-width="1.2" stroke-linejoin="round"><polygon points="837,131 936,179 936,237 837,189" fill="#1E6980"/><polygon points="936,179 1035,131 1035,189 936,237" fill="#174355"/><polygon points="936,83 1035,131 936,179 837,131" fill="url(#surface)"/></g>
 <g fill="none" stroke="#E1FFFB" stroke-opacity=".8" stroke-width="1.8" stroke-linejoin="round">
 <path d="M936 101L993 129L936 157L879 129Z M936 116L965 130L936 144L907 130Z"/>
 <path d="M866 147L866 175L901 192M1006 147L1006 175L972 192"/>
 </g>
 <g fill="#E1FFFB"><circle cx="866" cy="147" r="3"/><circle cx="1006" cy="147" r="3"/><circle cx="936" cy="101" r="3"/></g>
-<g font-family="Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#8CA1BC"><text x="789" y="56">BUILD / TEST / REFINE</text><text x="980" y="386">SYSTEMS · 01</text></g>
+</g><g font-family="Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#8CA1BC"><text x="789" y="56">BUILD / TEST / REFINE</text><text x="980" y="386">SYSTEMS · 01</text></g>
 <g font-family="Arial, Helvetica, sans-serif">
 <rect x="54" y="51" width="35" height="5" rx="2.5" fill="#81E6D9"/>
 <text x="104" y="59" fill="#8CA1BC" font-family="Consolas, monospace" font-size="15" letter-spacing="2.5">DEVELOPER PORTFOLIO / ZV</text>
